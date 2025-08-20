@@ -1,8 +1,7 @@
 "use client";
 import Footer from "@/app/components/footer/page";
-import { Button, Card, Divider, Image, } from "antd";
+import { Button,Divider, Image, } from "antd";
 import Search from "antd/es/transfer/search";
-import { Link } from "lucide-react";
 import { useParams } from "next/navigation";
 import { useState } from "react";
 
@@ -142,7 +141,7 @@ export default function BruchDetail() {
                 <div className="pl-12 pt-8">
                     <h1 className="text-semibold text-2xl font-semibold">ការបញ្ចុះតម្លៃដែលមាន</h1>
                         <div className="grid grid-cols-4 gap-6 pt-4 md:grid-cols-2 sm:grid-cols-1 lg:grid-cols-4 ">
-                            {discountValue.map((discount,index)=>(
+                            {discountValue.map((discount)=>(
                             <div className="border rounded-lg p-4 border-indigo-500 cursor-pointer hover:bg-sky-200">
                                 <p className="text-gray-600">{discount.name}</p>
                             </div>
@@ -172,7 +171,7 @@ export default function BruchDetail() {
                  
                 </div>
                 <div className="relative pl-12 grid grid-cols-3 grid-rows-2 gap-6 pt-6 pr-4">
-                    {menu.map((menu,index)=>(
+                    {menu.map((menu)=>(
                     <div> 
                         {menu.subMenu && menu.subMenu.length >0  && (
 

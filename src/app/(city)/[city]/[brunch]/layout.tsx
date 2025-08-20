@@ -29,18 +29,18 @@ interface Foods {
   discountMember?: string;
 }
 
-const foods: Foods[] = [
-  { storeName: "Japen Company", description: "Soab Hot Pot", imageUrl: "/image/chefkitchen.png", name: "The capital foods of Cambodia, known for its rich history and vibrant culture.", discount: "10% off on first order", discountMember: "15% off for members" },
-  { storeName: "Japen Company", description: "Sea food", imageUrl: "/image/chefkitchen.png", name: "The capital foods of Cambodia, known for its rich history and vibrant culture.", discount: "10% off on first order", discountMember: "15% off for membership in month" },
-  { storeName: "Japen Company", description: "Dessert", imageUrl: "/image/chefkitchen.png", name: "The capital foods of Cambodia, known for its rich history and vibrant culture.", discount: "10% off on first order", discountMember: "15% off for members" },
-  { storeName: "Japen Company", description: "Hot pot", imageUrl: "/image/chefkitchen.png", name: "The capital foods of Cambodia, known for its rich history and vibrant culture.", discount: "10% off on first order", discountMember: "15% off for members" },
-  { storeName: "Japen Company", description: "Cake and Bekery", imageUrl: "/image/chefkitchen.png", name: "The capital foods of Cambodia, known for its rich history and vibrant culture.", discount: "10% off on first order", },
-  { storeName: "Japen Company", description: "Tea and Coffee", imageUrl: "/image/chefkitchen.png", name: "The capital foods of Cambodia, known for its rich history and vibrant culture.", discount: "10% off on first order", discountMember: "15% off for members" },
-  { storeName: "Japen Company", description: "Soap", imageUrl: "/image/chefkitchen.png", name: "The capital foods of Cambodia, known for its rich history and vibrant culture.", discount: "10% off on first order", discountMember: "15% off for members" },
-  { storeName: "Japen Company", description: "Instead Noudle", imageUrl: "/image/chefkitchen.png", name: "The capital foods of Cambodia, known for its rich history and vibrant culture.", discount: "10% off on first order", discountMember: "15% off for members" },
-  { storeName: "Japen Company", description: "Friute", imageUrl: "/image/chefkitchen.png", name: "The capital foods of Cambodia, known for its rich history and vibrant culture.", discount: "10% off on first order", discountMember: "15% off for members" },
-  { storeName: "Japen Company", description: "Fried Checken", imageUrl: "/image/chefkitchen.png", name: "The capital foods of Cambodia, known for its rich history and vibrant culture.", discount: "10% off on first order", discountMember: "15% off for members" },
-];
+// const foods: Foods[] = [
+//   { storeName: "Japen Company", description: "Soab Hot Pot", imageUrl: "/image/chefkitchen.png", name: "The capital foods of Cambodia, known for its rich history and vibrant culture.", discount: "10% off on first order", discountMember: "15% off for members" },
+//   { storeName: "Japen Company", description: "Sea food", imageUrl: "/image/chefkitchen.png", name: "The capital foods of Cambodia, known for its rich history and vibrant culture.", discount: "10% off on first order", discountMember: "15% off for membership in month" },
+//   { storeName: "Japen Company", description: "Dessert", imageUrl: "/image/chefkitchen.png", name: "The capital foods of Cambodia, known for its rich history and vibrant culture.", discount: "10% off on first order", discountMember: "15% off for members" },
+//   { storeName: "Japen Company", description: "Hot pot", imageUrl: "/image/chefkitchen.png", name: "The capital foods of Cambodia, known for its rich history and vibrant culture.", discount: "10% off on first order", discountMember: "15% off for members" },
+//   { storeName: "Japen Company", description: "Cake and Bekery", imageUrl: "/image/chefkitchen.png", name: "The capital foods of Cambodia, known for its rich history and vibrant culture.", discount: "10% off on first order", },
+//   { storeName: "Japen Company", description: "Tea and Coffee", imageUrl: "/image/chefkitchen.png", name: "The capital foods of Cambodia, known for its rich history and vibrant culture.", discount: "10% off on first order", discountMember: "15% off for members" },
+//   { storeName: "Japen Company", description: "Soap", imageUrl: "/image/chefkitchen.png", name: "The capital foods of Cambodia, known for its rich history and vibrant culture.", discount: "10% off on first order", discountMember: "15% off for members" },
+//   { storeName: "Japen Company", description: "Instead Noudle", imageUrl: "/image/chefkitchen.png", name: "The capital foods of Cambodia, known for its rich history and vibrant culture.", discount: "10% off on first order", discountMember: "15% off for members" },
+//   { storeName: "Japen Company", description: "Friute", imageUrl: "/image/chefkitchen.png", name: "The capital foods of Cambodia, known for its rich history and vibrant culture.", discount: "10% off on first order", discountMember: "15% off for members" },
+//   { storeName: "Japen Company", description: "Fried Checken", imageUrl: "/image/chefkitchen.png", name: "The capital foods of Cambodia, known for its rich history and vibrant culture.", discount: "10% off on first order", discountMember: "15% off for members" },
+// ];
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],

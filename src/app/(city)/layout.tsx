@@ -1,9 +1,6 @@
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-import Center, { Logo } from "../components/center/page";
-import { City } from "../components/city/page";
-import Footer from "../components/footer/page";
-import TitleFooter from "../components/titlefooter/page";
+import{ Logo } from "../components/center/page";
 import { Globe, LocationEdit, ShoppingCart, User } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
@@ -34,12 +31,12 @@ const geistMono = Geist_Mono({
   variable: "--font-geist-mono",
   subsets: ["latin"],
 });
-const logos: Logo[]=[
-  { imageUrl: "/image/appleLogo.png" },
-  { imageUrl: "/image/appleLogo.png" },
-  { imageUrl: "/image/appleLogo.png" },
+// const logos: Logo[]=[
+//   { imageUrl: "/image/appleLogo.png" },
+//   { imageUrl: "/image/appleLogo.png" },
+//   { imageUrl: "/image/appleLogo.png" },
   
-];
+// ];
 export default async function CityLayout({
   children,
 }: Readonly<{
